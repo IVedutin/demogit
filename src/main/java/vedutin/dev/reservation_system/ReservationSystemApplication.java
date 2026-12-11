@@ -8,6 +8,8 @@ public class ReservationSystemApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(ReservationSystemApplication.class, args);
+        System.out.println("Hello backend!");
+        System.out.println("hello world!");
 	}
 
 }
